@@ -29,6 +29,14 @@ ifeq ($(CONFIG_ARCH_KALAMA), y)
 		kalama-mm-atp-overlay.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_NIOBE), y)
+	dtbo-y += hw_fence/niobe-hw-fence.dtbo \
+		niobe-mm-atp-overlay.dtbo \
+		niobe-mm-idp-overlay.dtbo \
+		niobe-mm-qxr-overlay.dtbo \
+		niobe-mm-rumi-overlay.dtbo
+endif
+
 always-y    := $(dtb-y) $(dtbo-y)
 subdir-y    := $(dts-dirs)
 clean-files    := *.dtb *.dtbo
