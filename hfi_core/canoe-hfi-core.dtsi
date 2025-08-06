@@ -46,6 +46,10 @@
 				   <&dcp_smp2p_out 12>;
 		qcom,smem-state-names = "stop", "ping", "wdog", "fatal";
 
+		/* smp2p communication from apss to dcp */
+		qcom,smem-states = <&dcp_smp2p_out 0>;
+		qcom,smem-state-names = "stop";
+
 		/* DCP properties */
 		iommus = <&apps_smmu 0x19A3 0x0>;
 		dma-coherent;
